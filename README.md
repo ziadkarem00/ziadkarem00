@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="assets/night-shift-banner.jpg" alt="Night Shift — hand-inked illustration of a raccoon inventor sketching circuits under a warm copper desk lamp" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-shift-mascot.png" />
+    <img src="assets/night-shift-mascot.gif" alt="Night Shift raccoon inventor mascot" width="112" height="112" />
+  </picture>
+</p>
+
 <h1 align="center">Ziad Karem</h1>
 
 <p align="center">
@@ -14,14 +25,22 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/ziad-karem"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#featured-projects"><strong>Featured Projects</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ziadkarem00?tab=repositories"><strong>All Repositories</strong></a>
+</p>
+
+<p align="center">
   <em>"My creativity comes from merging solitude and noticing changes."</em>
 </p>
 
 ---
 
-## Featured Desktop Apps
+## Featured Projects
 
-Built with **Rust** and **Tauri 2** for Windows x64 — local-first, offline, and free of mandatory accounts or telemetry.
+Flagship **Rust + Tauri 2** desktop applications for Windows x64 — offline-first, local-only, and built without mandatory accounts or telemetry.
 
 <table>
   <tr>
@@ -29,28 +48,30 @@ Built with **Rust** and **Tauri 2** for Windows x64 — local-first, offline, an
       <a href="https://github.com/ziadkarem00/Context-Forge">
         <img src="https://raw.githubusercontent.com/ziadkarem00/Context-Forge/main/docs/screenshots/context-forge-workspace.png" alt="Context Forge desktop workspace showing live redacted export preview and budget meter" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/Context-Forge">Context Forge</a></h3>
-      <p>Turns local codebases into budgeted, secret-redacted AI context bundles (Markdown, XML, JSON, Plain Text). Includes nested <code>.gitignore</code> handling, read-only Git awareness, offline <code>cl100k_base</code> / <code>o200k_base</code> &amp; heuristic token estimates, and an optional CLI.</p>
+      <h2><a href="https://github.com/ziadkarem00/Context-Forge">Context Forge</a></h2>
+      <p><strong>Codebases → safe, budgeted AI context bundles.</strong></p>
+      <p>Turns local repositories into Markdown, XML, JSON, or Plain Text exports with nested <code>.gitignore</code> handling, deterministic secret redaction, read-only Git awareness, offline <code>cl100k_base</code> / <code>o200k_base</code> &amp; heuristic token estimates, and an optional CLI.</p>
       <p>
         <strong>Stack:</strong> Rust · Tauri 2 · React · TypeScript<br />
-        <a href="https://github.com/ziadkarem00/Context-Forge/releases/tag/v0.1.0">Release v0.1.0</a> · MIT License
+        <strong>Status:</strong> <a href="https://github.com/ziadkarem00/Context-Forge/releases/tag/v0.1.0">Release v0.1.0 (Windows x64)</a> · MIT License
       </p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/md-forge">
         <img src="https://raw.githubusercontent.com/ziadkarem00/md-forge/main/docs/screenshots/md-forge-converter.png" alt="MD Forge desktop document-to-Markdown converter interface" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/md-forge">MD Forge</a></h3>
-      <p>Converts PDFs, Office files, spreadsheets, images (OCR with bundled English &amp; Arabic <code>tessdata_fast</code> models), and <code>.zip</code> archives into readable Markdown with Zip Slip path-traversal protection.</p>
+      <h2><a href="https://github.com/ziadkarem00/md-forge">MD Forge</a></h2>
+      <p><strong>Documents → readable Markdown &amp; AI context packs.</strong></p>
+      <p>Converts PDFs, Office files, spreadsheets, images (OCR with bundled English &amp; Arabic <code>tessdata_fast</code> models), and <code>.zip</code> archives into clean Markdown with Zip Slip path-traversal protection.</p>
       <p>
         <strong>Stack:</strong> Rust · Tauri 2 · TypeScript<br />
-        <a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0">Release v1.1.0</a> · MIT License (first-party code)
+        <strong>Status:</strong> <a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0">v1.1.0 tag</a> (downloads pending verification) · MIT License (first-party code)
       </p>
     </td>
   </tr>
 </table>
 
-> Windows x64 binaries are distributed via GitHub Releases. See each repository's README for installation requirements, verification details, and known limitations.
+> **Release status note:** Context Forge `v0.1.0` includes Windows x64 binaries and checksums on GitHub Releases. MD Forge `v1.1.0` binary downloads are still being verified (`SHA256SUMS.txt` only is currently attached). See each repository's README for build instructions, requirements, and known limitations.
 
 ---
 
@@ -105,5 +126,5 @@ Personal web gifts and coursework kept public on GitHub:
 ---
 
 <p align="center">
-  Explore all repositories on <a href="https://github.com/ziadkarem00?tab=repositories">GitHub</a>.
+  Connect on <a href="https://www.linkedin.com/in/ziad-karem">LinkedIn</a> · Explore all repositories on <a href="https://github.com/ziadkarem00?tab=repositories">GitHub</a>.
 </p>
