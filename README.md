@@ -1,175 +1,177 @@
 <p align="center">
-  <img src="assets/night-shift-banner.jpg" alt="Night Shift — hand-inked illustration of a raccoon inventor sketching circuits under a warm copper desk lamp" width="100%" />
+  <img src="assets/night-shift/hero-banner.jpg" alt="Night Shift — hand-inked illustration of a raccoon inventor sketching diagrams at a late-night Cairo workbench at 03:14 with a copper desk lamp, green CRT monitor, vintage comics, sleeping cat, coffee, and breadboard" width="100%" />
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-shift-mascot.png" />
-    <img src="assets/night-shift-mascot.gif" alt="Night Shift raccoon inventor mascot" width="104" height="104" />
-  </picture>
-</p>
-
-<h1 align="center">Ziad Karem</h1>
-
-<p align="center">Open to AI automation and software development internships · <a href="https://www.linkedin.com/in/ziadkarem/"><strong>LinkedIn</strong></a></p>
-
-<p align="center">
-  <strong>Offline desktop tools · Browser extensions · Web apps</strong>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ziadkarem00?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-ziadkarem00-272D36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile ziadkarem00" />
-  </a>
-  <img src="https://img.shields.io/badge/Desktop-Rust%20%2B%20Tauri%202-D9822B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust and Tauri 2" />
-  <img src="https://img.shields.io/badge/Web-TypeScript%20%2B%20React-272D36?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript and React" />
-  <img src="https://img.shields.io/badge/Extensions-Manifest%20V3-3EA67A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chromium Manifest V3" />
-</p>
-
-<p align="center">
-  <em>"My creativity comes from merging solitude and noticing changes."</em>
-</p>
-
----
-
-## Featured Desktop Apps
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/Context-Forge">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Context-Forge/main/docs/screenshots/context-forge-workspace.png" alt="Context Forge desktop workspace" width="100%" />
-      </a>
-      <h2><a href="https://github.com/ziadkarem00/Context-Forge">Context Forge</a></h2>
-      <sub>Codebases → budgeted, secret-redacted AI context bundles.</sub><br />
-      <sub>Rust · Tauri 2 · React · TypeScript · MIT</sub><br /><br />
-      <a href="https://github.com/ziadkarem00/Context-Forge/releases/tag/v0.1.0"><strong>Download v0.1.0 (Win x64) →</strong></a>
+    <td width="136" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/night-shift/mascot-static.png" />
+        <img src="assets/night-shift/mascot-blink.gif" alt="Animated Night Shift raccoon inventor mascot blinking thoughtfully" width="112" height="112" />
+      </picture>
     </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/md-forge">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/md-forge/main/docs/screenshots/md-forge-converter.png" alt="MD Forge desktop converter" width="100%" />
-      </a>
-      <h2><a href="https://github.com/ziadkarem00/md-forge">MD Forge</a></h2>
-      <sub>PDFs, Office docs &amp; OCR (EN/AR) → readable Markdown.</sub><br />
-      <sub>Rust · Tauri 2 · TypeScript · MIT (first-party)</sub><br /><br />
-      <a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0"><strong>Download v1.1.0 (Win x64) →</strong></a>
+    <td valign="middle">
+      <h2>Ziad Karem</h2>
+      <p>
+        <strong>BIS student in Cairo</strong> building useful offline tools, browser extensions, AI workflows and indie experiments.<br />
+        <sub>Open to AI automation and software development internships.</sub>
+      </p>
+      <p>
+        <a href="#featured-work"><strong>Featured Work</strong></a>
+        &nbsp;·&nbsp;
+        <a href="#selected-projects"><strong>Selected Projects</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/ziadkarem00?tab=repositories"><strong>GitHub</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://www.linkedin.com/in/ziadkarem/"><strong>LinkedIn</strong></a>
+      </p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Pinned Tools & Extensions
+## Featured Work
+
+Local-first **Rust + Tauri 2** desktop apps for Windows x64 — built to run offline without mandatory accounts or telemetry.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ziadkarem00/Context-Forge">
+        <img src="https://raw.githubusercontent.com/ziadkarem00/Context-Forge/main/docs/screenshots/context-forge-workspace.png" alt="Context Forge desktop workspace showing file tree, live redacted export preview, and token budget meter" width="100%" />
+      </a>
+      <h3><a href="https://github.com/ziadkarem00/Context-Forge">Context Forge</a></h3>
+      <p>Turns local codebases into budgeted, secret-redacted AI context bundles (Markdown, XML, JSON, Plain Text) with nested <code>.gitignore</code> rules, read-only Git diffs, offline token estimates, and an optional CLI.</p>
+      <p>
+        <a href="https://github.com/ziadkarem00/Context-Forge/releases/tag/v0.1.0"><strong>Download v0.1.0 (Windows x64) →</strong></a><br />
+        <sub>Rust · Tauri 2 · React · TypeScript · MIT · <a href="https://github.com/ziadkarem00/Context-Forge">Source</a> · <a href="https://github.com/ziadkarem00/Context-Forge/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS</a></sub>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ziadkarem00/md-forge">
+        <img src="https://raw.githubusercontent.com/ziadkarem00/md-forge/main/docs/screenshots/md-forge-converter.png" alt="MD Forge desktop converter turning documents and images into readable Markdown" width="100%" />
+      </a>
+      <h3><a href="https://github.com/ziadkarem00/md-forge">MD Forge</a></h3>
+      <p>Converts PDFs, Office files, spreadsheets, images (bundled English &amp; Arabic OCR), and <code>.zip</code> archives into clean, readable Markdown with path-traversal protection.</p>
+      <p>
+        <a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0"><strong>Download v1.1.0 (Windows x64) →</strong></a><br />
+        <sub>Rust · Tauri 2 · TypeScript · MIT (first-party) · <a href="https://github.com/ziadkarem00/md-forge">Source</a> · <a href="https://github.com/ziadkarem00/md-forge/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS</a></sub>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Selected Projects
 
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/QuickQR">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/QuickQR/main/docs/preview.jpg" alt="QuickQR studio preview" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/QuickQR/main/docs/preview.jpg" alt="QuickQR browser-based QR code studio preview" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/QuickQR">QuickQR</a></h3>
-      <sub>QR studio for links, Wi-Fi &amp; contacts · PNG / SVG / PDF</sub><br />
-      <a href="https://quick-qr-theta.vercel.app"><strong>Live Demo</strong></a> · <a href="https://github.com/ziadkarem00/QuickQR">Source</a>
+      <p><strong><a href="https://github.com/ziadkarem00/QuickQR">QuickQR</a></strong><br />
+      <sub>Browser QR studio for links, Wi-Fi &amp; contacts · PNG, SVG, PDF · MIT</sub><br />
+      <a href="https://quick-qr-theta.vercel.app">Live Demo</a> · <a href="https://github.com/ziadkarem00/QuickQR">Source</a></p>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/Chameleon-Extension">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Chameleon-Extension/main/screenshots/live-camouflage.png" alt="Chameleon DOM live webpage camouflage" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/Chameleon-Extension/main/screenshots/live-camouflage.png" alt="Chameleon DOM extension showing procedural geckos blending into webpage colors" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/Chameleon-Extension">Chameleon DOM</a></h3>
-      <sub>Procedural 2-bone IK geckos with live color camouflage</sub><br />
-      <a href="https://github.com/ziadkarem00/Chameleon-Extension/releases/tag/v1.0"><strong>Release v1.0</strong></a> · <a href="https://github.com/ziadkarem00/Chameleon-Extension">Source</a>
+      <p><strong><a href="https://github.com/ziadkarem00/Chameleon-Extension">Chameleon DOM</a></strong><br />
+      <sub>Procedural 2-bone IK geckos with live CSS surface camouflage · MV3 · MIT</sub><br />
+      <a href="https://github.com/ziadkarem00/Chameleon-Extension/releases/tag/v1.0">Release v1.0</a> · <a href="https://github.com/ziadkarem00/Chameleon-Extension">Source</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/voxmark">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/voxmark/main/docs/preview.jpg" alt="VoxMark AI popup preview" height="280" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/voxmark/main/docs/preview.jpg" alt="VoxMark AI text-to-speech extension popup preview" height="260" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/voxmark">VoxMark AI</a></h3>
-      <sub>Right-click text-to-speech · Browser &amp; OpenAI TTS</sub><br />
-      <a href="https://github.com/ziadkarem00/voxmark/releases/tag/v1.0"><strong>Release v1.0</strong></a> · <a href="https://github.com/ziadkarem00/voxmark">Source</a>
+      <p><strong><a href="https://github.com/ziadkarem00/voxmark">VoxMark AI</a></strong><br />
+      <sub>Right-click text-to-speech · Browser &amp; optional OpenAI TTS · MV3 · MIT</sub><br />
+      <a href="https://github.com/ziadkarem00/voxmark/releases/tag/v1.0">Release v1.0</a> · <a href="https://github.com/ziadkarem00/voxmark">Source</a></p>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/e-typer">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/e-typer/main/docs/preview.jpg" alt="E-Typer popup preview" height="280" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/e-typer/main/docs/preview.jpg" alt="E-Typer email shortcut expander extension popup preview" height="260" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/e-typer">E-Typer</a></h3>
-      <sub>Zero-dependency email shortcut expander (MV3)</sub><br />
-      <a href="https://github.com/ziadkarem00/e-typer/releases/tag/v1.0.0"><strong>Release v1.0.0</strong></a> · <a href="https://github.com/ziadkarem00/e-typer">Source</a>
+      <p><strong><a href="https://github.com/ziadkarem00/e-typer">E-Typer</a></strong><br />
+      <sub>Zero-dependency email shortcut expander · MV3 · MIT</sub><br />
+      <a href="https://github.com/ziadkarem00/e-typer/releases/tag/v1.0.0">Release v1.0.0</a> · <a href="https://github.com/ziadkarem00/e-typer">Source</a></p>
     </td>
   </tr>
-</table>
-
----
-
-## More Builds
-
-<table>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/BLOKZ-Tab-Locker/main/screenshots/banner.png" alt="BLOKZ Tab & App Locker banner" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/BLOKZ-Tab-Locker/main/screenshots/banner.png" alt="BLOKZ Tab and App Locker browser extension banner" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker">BLOKZ — Tab &amp; App Locker</a></h3>
-      <sub>PIN-gated privacy overlay for Chromium tabs · <a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker/releases/tag/v1.4.0">v1.4.0</a></sub>
+      <p><strong><a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker">BLOKZ — Tab &amp; App Locker</a></strong><br />
+      <sub>PIN-gated privacy overlay for selected Chromium tabs · MV3 · MIT</sub><br />
+      <a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker/releases/tag/v1.4.0">Release v1.4.0</a> · <a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker">Source</a></p>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/ai-water-meter">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/ai-water-meter/main/screenshots/ai_water_meter_hero_banner.png" alt="AI Water Meter banner" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/ai-water-meter/main/screenshots/ai_water_meter_hero_banner.png" alt="AI Water Meter browser companion hero banner" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/ai-water-meter">AI Water Meter</a></h3>
-      <sub>ChatGPT &amp; Gemini water estimator (idea: Hussain Mostafa) · <a href="https://github.com/ziadkarem00/ai-water-meter/releases/tag/v3.1.0">v3.1.0</a></sub>
+      <p><strong><a href="https://github.com/ziadkarem00/ai-water-meter">AI Water Meter</a></strong><br />
+      <sub>ChatGPT &amp; Gemini water estimator · idea by Hussain Mostafa · MV3 · MIT</sub><br />
+      <a href="https://github.com/ziadkarem00/ai-water-meter/releases/tag/v3.1.0">Release v3.1.0</a> · <a href="https://github.com/ziadkarem00/ai-water-meter">Source</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/Ai-Business-Assistant">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Ai-Business-Assistant/main/docs/preview.jpg" alt="AI Business Assistant dashboard" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/Ai-Business-Assistant/main/docs/preview.jpg" alt="AI Business Assistant bilingual retail analytics Streamlit dashboard" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/Ai-Business-Assistant">AI Business Assistant</a></h3>
-      <sub>Bilingual retail analytics &amp; forecasting · Python · Streamlit · FastAPI</sub>
+      <p><strong><a href="https://github.com/ziadkarem00/Ai-Business-Assistant">AI Business Assistant</a></strong><br />
+      <sub>Bilingual retail analytics, forecasting &amp; sentiment · Python · Streamlit · FastAPI</sub><br />
+      <a href="https://github.com/ziadkarem00/Ai-Business-Assistant">Source</a></p>
     </td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/ziadkarem00/roast-my-cv">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/roast-my-cv/main/docs/preview.jpg" alt="Roast My CV interface" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/roast-my-cv/main/docs/preview.jpg" alt="Roast My CV bilingual résumé feedback interface" width="100%" />
       </a>
-      <h3><a href="https://github.com/ziadkarem00/roast-my-cv">Roast My CV</a></h3>
-      <sub>Bilingual résumé feedback prototype · <a href="https://roast-my-cv-eight.vercel.app">Live Demo</a></sub>
+      <p><strong><a href="https://github.com/ziadkarem00/roast-my-cv">Roast My CV</a></strong><br />
+      <sub>Bilingual résumé feedback prototype with Arabic RTL · React · Vite · MIT</sub><br />
+      <a href="https://roast-my-cv-eight.vercel.app">Live Demo</a> · <a href="https://github.com/ziadkarem00/roast-my-cv">Source</a></p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <strong>Web Prototypes:</strong>
-  <a href="https://github.com/ziadkarem00/asset-vault">ASSET // VAULT</a> (<a href="https://asset-vault-taupe.vercel.app">Live</a>)
-  &nbsp;·&nbsp;
-  <a href="https://github.com/ziadkarem00/night-chess">Night Chess</a> (<a href="https://night-chess-olive.vercel.app">Live</a>)
-</p>
-
 <details>
-<summary><strong>Stack &amp; More Repositories</strong></summary>
+<summary><strong>More experiments, web prototypes &amp; gifts</strong></summary>
 
-| Area | Stack |
-| :--- | :--- |
-| **Desktop** | Rust · Tauri 2 · Windows x64 (NSIS, WebView2) · PowerShell |
-| **Web** | TypeScript · JavaScript · React · Next.js · Vite · Tailwind CSS |
-| **Extensions** | Chromium Manifest V3 (Chrome, Edge, Brave) · Vanilla JS |
-| **Data & ML** | Python · Pandas · NumPy · scikit-learn · Plotly · Streamlit · FastAPI |
-
-**Personal & course projects:**
-[yassin-ziad-cave](https://github.com/ziadkarem00/yassin-ziad-cave) ([live](https://yassin-ziad-cave.vercel.app)) ·
-[abdulrahman-dororo](https://github.com/ziadkarem00/abdulrahman-dororo) ([live](https://abdulrahman-dororo.vercel.app)) ·
-[waleeds-clover](https://github.com/ziadkarem00/waleeds-clover) ([live](https://waleeds-clover-9vlz.vercel.app)) ·
-[basmalas-castle](https://github.com/ziadkarem00/basmalas-castle) ([live](https://basmalas-castle.vercel.app)) ·
-[GreenFork-facebook-marketing-project](https://github.com/ziadkarem00/GreenFork-facebook-marketing-project)
+- **[ASSET // VAULT](https://github.com/ziadkarem00/asset-vault)** — Digital asset marketplace UI prototype · Next.js 16, React 19, TypeScript ([live](https://asset-vault-taupe.vercel.app))
+- **[Night Chess](https://github.com/ziadkarem00/night-chess)** — Mobile-first shared chess room prototype with optional Redis persistence ([live](https://night-chess-olive.vercel.app))
+- **[yassin-ziad-cave](https://github.com/ziadkarem00/yassin-ziad-cave)** — Static illustrated memory gallery and local journal ([live](https://yassin-ziad-cave.vercel.app))
+- **[abdulrahman-dororo](https://github.com/ziadkarem00/abdulrahman-dororo)** — Dark-mode single-series web app · Next.js, TypeScript ([live](https://abdulrahman-dororo.vercel.app))
+- **[waleeds-clover](https://github.com/ziadkarem00/waleeds-clover)** — Dark-mode single-series web app · Next.js, TypeScript ([live](https://waleeds-clover-9vlz.vercel.app))
+- **[basmalas-castle](https://github.com/ziadkarem00/basmalas-castle)** — Personal static web gift ([live](https://basmalas-castle.vercel.app))
+- **[GreenFork-facebook-marketing-project](https://github.com/ziadkarem00/GreenFork-facebook-marketing-project)** — Team digital marketing course project
 
 </details>
 
 ---
 
-<p align="center">
-  <strong>Let's connect</strong>
-</p>
+## After Hours
+
+> *"My creativity comes from merging solitude and noticing changes."*
+
+Most of what I build starts late at night out of curiosity — a quiet desk, a problem worth untangling, and software that feels thoughtful instead of noisy. Outside practical tools and BIS coursework, I gravitate toward creative software, vintage comic inkwork, and small indie game-development experiments where craft and play meet.
+
+---
+
+## Stack & Contact
+
+| Area | Tools |
+| :--- | :--- |
+| **Desktop & Systems** | Rust · Tauri 2 · Windows x64 (NSIS, WebView2) · PowerShell |
+| **Web & Interfaces** | TypeScript · JavaScript · React · Next.js · Vite · Tailwind CSS |
+| **Browser Extensions** | Chromium Manifest V3 (Chrome, Edge, Brave) · Vanilla JS |
+| **Data & AI Workflows** | Python · Pandas · NumPy · scikit-learn · Plotly · Streamlit · FastAPI |
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ziadkarem/">
@@ -177,6 +179,14 @@
   </a>
   &nbsp;
   <a href="https://github.com/ziadkarem00?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-All%20Repositories-272D36?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-ziadkarem00-272D36?style=for-the-badge&logo=github&logoColor=white" alt="Browse Ziad Karem's repositories on GitHub" />
   </a>
+</p>
+
+<p align="center">
+  <img src="assets/night-shift/signature-footer.jpg" alt="Night Shift signature illustration of a raccoon inventor writing in a notebook under a warm copper desk lamp with blueprints, calipers, and a mug of coffee" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Ziad Karem · Cairo · Built on the night shift</sub>
 </p>
