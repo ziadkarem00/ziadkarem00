@@ -11,6 +11,8 @@
 
 <h1 align="center">Ziad Karem</h1>
 
+<p align="center">Open to AI automation and software development internships · <a href="https://www.linkedin.com/in/ziadkarem/"><strong>LinkedIn</strong></a></p>
+
 <p align="center">
   <strong>Offline desktop tools · Browser extensions · Web apps</strong>
 </p>
@@ -50,7 +52,7 @@
       <h2><a href="https://github.com/ziadkarem00/md-forge">MD Forge</a></h2>
       <sub>PDFs, Office docs &amp; OCR (EN/AR) → readable Markdown.</sub><br />
       <sub>Rust · Tauri 2 · TypeScript · MIT (first-party)</sub><br /><br />
-      <a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0"><strong>v1.1.0 tag</strong></a> <sub>(downloads pending verification)</sub>
+      <a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0"><strong>Download v1.1.0 (Win x64) →</strong></a>
     </td>
   </tr>
 </table>
