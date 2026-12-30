@@ -33,132 +33,80 @@
 
 ## Featured Work
 
-Local-first **Rust + Tauri 2** desktop apps for Windows x64 — built to run offline without mandatory accounts or telemetry.
+Four local-first **Rust applications for Windows x64** — Tauri desktop interfaces for Context Forge and MD Forge; lightweight local browser interfaces for Slipweft and CacheScope. No mandatory accounts.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/Context-Forge">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Context-Forge/main/docs/screenshots/context-forge-workspace.png" alt="Context Forge desktop workspace showing file tree, live redacted export preview, and token budget meter" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/Context-Forge/main/docs/screenshots/context-forge-workspace.png" alt="Context Forge desktop workspace showing the file tree, redacted export preview and token budget meter" width="100%" />
       </a>
       <h3><a href="https://github.com/ziadkarem00/Context-Forge">Context Forge</a></h3>
-      <p>Turns local codebases into budgeted, secret-redacted AI context bundles (Markdown, XML, JSON, Plain Text) with nested <code>.gitignore</code> rules, read-only Git diffs, offline token estimates, and an optional CLI.</p>
-      <p>
-        <a href="https://github.com/ziadkarem00/Context-Forge/releases/tag/v0.1.0"><strong>Download v0.1.0 (Windows x64) →</strong></a><br />
-        <sub>Rust · Tauri 2 · React · TypeScript · MIT · <a href="https://github.com/ziadkarem00/Context-Forge">Source</a> · <a href="https://github.com/ziadkarem00/Context-Forge/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS</a></sub>
-      </p>
+      <p>Budgeted, secret-redacted AI context bundles from local codebases. Nested <code>.gitignore</code> rules, read-only Git diffs, offline token estimates and an optional CLI.</p>
+      <p><a href="https://github.com/ziadkarem00/Context-Forge/releases/tag/v0.1.0"><strong>Download v0.1.0 (Windows x64) →</strong></a><br />
+      <sub>Rust · Tauri 2 · React · MIT · <a href="https://github.com/ziadkarem00/Context-Forge">Source</a> · <a href="https://github.com/ziadkarem00/Context-Forge/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/md-forge">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/md-forge/main/docs/screenshots/md-forge-converter.png" alt="MD Forge desktop converter turning documents and images into readable Markdown" width="100%" />
+        <img src="https://raw.githubusercontent.com/ziadkarem00/md-forge/main/docs/screenshots/md-forge-converter.png" alt="MD Forge desktop document-to-Markdown converter interface" width="100%" />
       </a>
       <h3><a href="https://github.com/ziadkarem00/md-forge">MD Forge</a></h3>
-      <p>Converts PDFs, Office files, spreadsheets, images (bundled English &amp; Arabic OCR), and <code>.zip</code> archives into clean, readable Markdown with path-traversal protection.</p>
-      <p>
-        <a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0"><strong>Download v1.1.0 (Windows x64) →</strong></a><br />
-        <sub>Rust · Tauri 2 · TypeScript · MIT (first-party) · <a href="https://github.com/ziadkarem00/md-forge">Source</a> · <a href="https://github.com/ziadkarem00/md-forge/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS</a></sub>
-      </p>
+      <p>Converts PDFs, Office files, spreadsheets, images (bundled English and Arabic OCR) and ZIP archives into Markdown. Local conversion and path-traversal protection.</p>
+      <p><a href="https://github.com/ziadkarem00/md-forge/releases/tag/v1.1.0"><strong>Download v1.1.0 (Windows x64) →</strong></a><br />
+      <sub>Rust · Tauri 2 · TypeScript · MIT (first-party) · <a href="https://github.com/ziadkarem00/md-forge">Source</a> · <a href="https://github.com/ziadkarem00/md-forge/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ziadkarem00/Slipweft">
+        <img src="https://raw.githubusercontent.com/ziadkarem00/Slipweft/v1.1.0/docs/review.png" alt="Slipweft v1.1.0 review screen showing eight synthetic tickets, hidden subjects, masked emails and tickets deferred for review" width="100%" />
+      </a>
+      <h3><a href="https://github.com/ziadkarem00/Slipweft">Slipweft</a></h3>
+      <p>Offline ticket validation and human-reviewed routing. English, Egyptian Arabic, Arabizi and mixed-language phrase rules, custom queues, optional private subject preview; CSV, JSON or Markdown export.</p>
+      <p><a href="https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/Slipweft-v1.1.0-windows-x64.zip"><strong>Download v1.1.0 (Windows x64 ZIP) →</strong></a><br />
+      <sub>Rust · Rule-based routing · MIT · <a href="https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/demo.gif">Demo</a> · <a href="https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS</a> · <a href="https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/routing.md">Evaluation</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ziadkarem00/CacheScope">
+        <img src="https://raw.githubusercontent.com/ziadkarem00/CacheScope/v0.2.0/screenshots/scan.png" alt="CacheScope v0.2.0 Windows CI dashboard on a disposable project with ranked logical sizes, one eligible debug graph and scan-only release profile" width="100%" />
+      </a>
+      <h3><a href="https://github.com/ziadkarem00/CacheScope">CacheScope</a></h3>
+      <p>Read-only project storage dashboard with ranked logical sizes, eligibility explanations and exact-path preview. Optional permanent removal of one narrowly verified Cargo incremental dependency graph; not a general disk cleaner.</p>
+      <p><a href="https://github.com/ziadkarem00/CacheScope/releases/tag/v0.2.0"><strong>Download v0.2.0 (Windows x64 ZIP) →</strong></a><br />
+      <sub>Rust · Local browser UI · MIT · <a href="https://github.com/ziadkarem00/CacheScope/releases/download/v0.2.0/SHA256SUMS">SHA256SUMS</a> · <a href="https://github.com/ziadkarem00/CacheScope/actions/runs/52779829968">Windows verification</a></sub></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### [Slipweft](https://github.com/ziadkarem00/Slipweft) — Local Support Triage
-
-<p align="center">
-  <a href="https://github.com/ziadkarem00/Slipweft">
-    <img src="https://raw.githubusercontent.com/ziadkarem00/Slipweft/v1.1.0/docs/review.png" alt="Slipweft v1.1.0 review screen showing eight synthetic tickets, masked emails, hidden subjects, priorities and unknown or mixed-intent tickets deferred for review" width="620" />
-  </a>
-</p>
-
-Offline Rust-powered Windows workspace: import CSV, Markdown or text tickets, validate records, mask email addresses and review suggested queues before exporting CSV, JSON or Markdown. Local phrase routing supports English, Egyptian Arabic, Arabizi and mixed-language subjects, with custom queues and optional private subject preview. The portable app opens its local interface in your browser; no account, API key or terminal required.
-
-[**Download v1.1.0 (Windows x64 ZIP) →**](https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/Slipweft-v1.1.0-windows-x64.zip) · [Demo](https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/demo.gif) · [SHA256SUMS](https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/SHA256SUMS.txt) · [Desktop evaluation](https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/routing.md)
-
-<sub>Rust · Rule-based routing · Human review · MIT</sub>
-
-**[CacheScope](https://github.com/ziadkarem00/CacheScope)** — Local Windows project-size analyzer in Rust. Ranked read-only storage dashboard, eligibility explanations and exact-path preview before optional removal of one narrowly verified Cargo incremental dependency graph; not a general disk cleaner. [Portable v0.2.0](https://github.com/ziadkarem00/CacheScope/releases/tag/v0.2.0) · [Windows screenshot](https://github.com/ziadkarem00/CacheScope/blob/v0.2.0/screenshots/scan.png) · [Windows verification](https://github.com/ziadkarem00/CacheScope/actions/runs/52779829968) · MIT
-
 ## Selected Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/QuickQR">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/QuickQR/main/docs/preview.jpg" alt="QuickQR browser-based QR code studio preview" width="100%" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/QuickQR">QuickQR</a></strong><br />
-      <sub>Browser QR studio for links, Wi-Fi &amp; contacts · PNG, SVG, PDF · MIT</sub><br />
-      <a href="https://quick-qr-theta.vercel.app">Live Demo</a> · <a href="https://github.com/ziadkarem00/QuickQR">Source</a></p>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/ziadkarem00/Ai-Business-Assistant"><img src="https://raw.githubusercontent.com/ziadkarem00/Ai-Business-Assistant/main/docs/preview.jpg" alt="AI Business Assistant bilingual retail analytics Streamlit dashboard" width="100%" /></a>
+      <p><strong><a href="https://github.com/ziadkarem00/Ai-Business-Assistant">AI Business Assistant</a></strong><br /><sub>Bilingual retail analytics, forecasting and sentiment · Python · Streamlit · FastAPI</sub></p>
     </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/Chameleon-Extension">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Chameleon-Extension/main/screenshots/live-camouflage.png" alt="Chameleon DOM extension showing procedural geckos blending into webpage colors" width="100%" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/Chameleon-Extension">Chameleon DOM</a></strong><br />
-      <sub>Procedural 2-bone IK geckos with live CSS surface camouflage · MV3 · MIT</sub><br />
-      <a href="https://github.com/ziadkarem00/Chameleon-Extension/releases/tag/v1.0">Release v1.0</a> · <a href="https://github.com/ziadkarem00/Chameleon-Extension">Source</a></p>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/ziadkarem00/QuickQR"><img src="https://raw.githubusercontent.com/ziadkarem00/QuickQR/main/docs/preview.jpg" alt="QuickQR browser-based QR code studio preview" width="100%" /></a>
+      <p><strong><a href="https://github.com/ziadkarem00/QuickQR">QuickQR</a></strong><br /><sub>QR studio · PNG, SVG, PDF · MIT</sub><br /><a href="https://quick-qr-theta.vercel.app">Live Demo</a> · <a href="https://github.com/ziadkarem00/QuickQR">Source</a></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/voxmark">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/voxmark/main/docs/preview.jpg" alt="VoxMark AI text-to-speech extension popup preview" height="260" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/voxmark">VoxMark AI</a></strong><br />
-      <sub>Right-click text-to-speech · Browser &amp; optional OpenAI TTS · MV3 · MIT</sub><br />
-      <a href="https://github.com/ziadkarem00/voxmark/releases/tag/v1.0">Release v1.0</a> · <a href="https://github.com/ziadkarem00/voxmark">Source</a></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/e-typer">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/e-typer/main/docs/preview.jpg" alt="E-Typer email shortcut expander extension popup preview" height="260" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/e-typer">E-Typer</a></strong><br />
-      <sub>Zero-dependency email shortcut expander · MV3 · MIT</sub><br />
-      <a href="https://github.com/ziadkarem00/e-typer/releases/tag/v1.0.0">Release v1.0.0</a> · <a href="https://github.com/ziadkarem00/e-typer">Source</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/BLOKZ-Tab-Locker/main/screenshots/banner.png" alt="BLOKZ Tab and App Locker browser extension banner" width="100%" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker">BLOKZ — Tab &amp; App Locker</a></strong><br />
-      <sub>PIN-gated privacy overlay for selected Chromium tabs · MV3 · MIT</sub><br />
-      <a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker/releases/tag/v1.4.0">Release v1.4.0</a> · <a href="https://github.com/ziadkarem00/BLOKZ-Tab-Locker">Source</a></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/ai-water-meter">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/ai-water-meter/main/screenshots/ai_water_meter_hero_banner.png" alt="AI Water Meter browser companion hero banner" width="100%" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/ai-water-meter">AI Water Meter</a></strong><br />
-      <sub>ChatGPT &amp; Gemini water estimator · idea by Hussain Mostafa · MV3 · MIT</sub><br />
-      <a href="https://github.com/ziadkarem00/ai-water-meter/releases/tag/v3.1.0">Release v3.1.0</a> · <a href="https://github.com/ziadkarem00/ai-water-meter">Source</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/Ai-Business-Assistant">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Ai-Business-Assistant/main/docs/preview.jpg" alt="AI Business Assistant bilingual retail analytics Streamlit dashboard" width="100%" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/Ai-Business-Assistant">AI Business Assistant</a></strong><br />
-      <sub>Bilingual retail analytics, forecasting &amp; sentiment · Python · Streamlit · FastAPI</sub><br />
-      <a href="https://github.com/ziadkarem00/Ai-Business-Assistant">Source</a></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/ziadkarem00/roast-my-cv">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/roast-my-cv/main/docs/preview.jpg" alt="Roast My CV bilingual résumé feedback interface" width="100%" />
-      </a>
-      <p><strong><a href="https://github.com/ziadkarem00/roast-my-cv">Roast My CV</a></strong><br />
-      <sub>Bilingual résumé feedback prototype with Arabic RTL · React · Vite · MIT</sub><br />
-      <a href="https://roast-my-cv-eight.vercel.app">Live Demo</a> · <a href="https://github.com/ziadkarem00/roast-my-cv">Source</a></p>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/ziadkarem00/Chameleon-Extension"><img src="https://raw.githubusercontent.com/ziadkarem00/Chameleon-Extension/main/screenshots/live-camouflage.png" alt="Chameleon DOM procedural geckos blending into webpage colors" width="100%" /></a>
+      <p><strong><a href="https://github.com/ziadkarem00/Chameleon-Extension">Chameleon DOM</a></strong><br /><sub>Procedural 2-bone IK geckos · CSS camouflage · MV3 · MIT</sub><br /><a href="https://github.com/ziadkarem00/Chameleon-Extension/releases/tag/v1.0">Release v1.0</a> · <a href="https://github.com/ziadkarem00/Chameleon-Extension">Source</a></p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>More experiments, web prototypes &amp; gifts</strong></summary>
+<summary><strong>More browser tools, experiments, web prototypes &amp; gifts</strong></summary>
+
+- **[VoxMark AI](https://github.com/ziadkarem00/voxmark)** — Right-click text-to-speech · browser mode and optional OpenAI TTS · MV3 · MIT ([release](https://github.com/ziadkarem00/voxmark/releases/tag/v1.0))
+- **[E-Typer](https://github.com/ziadkarem00/e-typer)** — Zero-dependency email shortcut expander · MV3 · MIT ([source](https://github.com/ziadkarem00/e-typer), [v1.0.0 release](https://github.com/ziadkarem00/e-typer/releases/tag/v1.0.0); latest source contains expansion fix)
+- **[BLOKZ — Tab & App Locker](https://github.com/ziadkarem00/BLOKZ-Tab-Locker)** — PIN-gated privacy overlay, not authentication · MV3 · MIT ([release](https://github.com/ziadkarem00/BLOKZ-Tab-Locker/releases/tag/v1.4.0))
+- **[AI Water Meter](https://github.com/ziadkarem00/ai-water-meter)** — ChatGPT and Gemini water estimator (rough estimates) · idea by Hussain Mostafa · MV3 · MIT ([release](https://github.com/ziadkarem00/ai-water-meter/releases/tag/v3.1.0))
+- **[Roast My CV](https://github.com/ziadkarem00/roast-my-cv)** — Bilingual résumé feedback prototype with Arabic RTL · React · Vite · MIT ([live demo](https://roast-my-cv-eight.vercel.app))
 
 - **[ASSET // VAULT](https://github.com/ziadkarem00/asset-vault)** — Digital asset marketplace UI prototype · Next.js 16, React 19, TypeScript ([live](https://asset-vault-taupe.vercel.app))
 - **[Night Chess](https://github.com/ziadkarem00/night-chess)** — Mobile-first shared chess room prototype with optional Redis persistence ([live](https://night-chess-olive.vercel.app))
@@ -184,7 +132,7 @@ Most of what I build starts late at night out of curiosity — a quiet desk, a p
 
 | Area | Tools |
 | :--- | :--- |
-| **Desktop & Systems** | Rust · Tauri 2 · Windows x64 (NSIS, WebView2) · PowerShell |
+| **Desktop & Systems** | Rust · Tauri 2 (Context Forge, MD Forge) · local loopback UIs (Slipweft, CacheScope) · Windows x64 · NSIS/WebView2 · PowerShell |
 | **Web & Interfaces** | TypeScript · JavaScript · React · Next.js · Vite · Tailwind CSS |
 | **Browser Extensions** | Chromium Manifest V3 (Chrome, Edge, Brave) · Vanilla JS |
 | **Data & AI Workflows** | Python · Pandas · NumPy · scikit-learn · Plotly · Streamlit · FastAPI |
