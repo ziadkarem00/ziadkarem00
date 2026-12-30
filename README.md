@@ -44,7 +44,7 @@ Four local-first **Rust applications for Windows x64** — Tauri desktop interfa
       <h3><a href="https://github.com/ziadkarem00/Context-Forge">Context Forge</a></h3>
       <p>Budgeted, secret-redacted AI context bundles from local codebases. Nested <code>.gitignore</code> rules, read-only Git diffs, offline token estimates and an optional CLI.</p>
       <p><a href="https://github.com/ziadkarem00/Context-Forge/releases/tag/v0.1.0"><strong>Download v0.1.0 (Windows x64) →</strong></a><br />
-      <sub>Rust · Tauri 2 · React · MIT · <a href="https://github.com/ziadkarem00/Context-Forge">Source</a> · <a href="https://github.com/ziadkarem00/Context-Forge/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS</a></sub></p>
+      <sub>Rust · Tauri 2 · React · MIT · <a href="https://github.com/ziadkarem00/Context-Forge">Source</a> · <a href="https://github.com/ziadkarem00/Context-Forge/releases/download/v0.1.0/SHA256SUMS.txt">SHA256SUMS</a> · <a href="https://github.com/ziadkarem00/Context-Forge/blob/6ecce7d094682978891c937c8e170158dd70f631/benchmarks/export.md">Export case study</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/md-forge">
@@ -64,7 +64,7 @@ Four local-first **Rust applications for Windows x64** — Tauri desktop interfa
       <h3><a href="https://github.com/ziadkarem00/Slipweft">Slipweft</a></h3>
       <p>Offline ticket validation and human-reviewed routing. English, Egyptian Arabic, Arabizi and mixed-language phrase rules, custom queues, optional private subject preview; CSV, JSON or Markdown export.</p>
       <p><a href="https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/Slipweft-v1.1.0-windows-x64.zip"><strong>Download v1.1.0 (Windows x64 ZIP) →</strong></a><br />
-      <sub>Rust · Rule-based routing · MIT · <a href="https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/demo.gif">Demo</a> · <a href="https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS</a> · <a href="https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/routing.md">Evaluation</a></sub></p>
+      <sub>Rust · Rule-based routing · MIT · <a href="https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/demo.gif">Demo</a> · <a href="https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/SHA256SUMS.txt">SHA256SUMS</a> · <a href="https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/routing.md">Initial evaluation</a> · <a href="https://github.com/ziadkarem00/Slipweft/blob/94690459c9496bf2812f4971c3b3e0019dd01d26/docs/challenge.md">48-ticket challenge</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/CacheScope">
