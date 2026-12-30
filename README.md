@@ -64,6 +64,8 @@ Local-first **Rust + Tauri 2** desktop apps for Windows x64 — built to run off
 
 ---
 
+**[Slipweft](https://github.com/ziadkarem00/Slipweft)** · A Rust CLI that turns support tickets into a review queue. It validates records, masks contact details and runs an optional classifier offline. [See the 8-ticket evaluation and the case it missed](https://github.com/ziadkarem00/Slipweft#does-it-work).
+
 ## Selected Projects
 
 <table>
