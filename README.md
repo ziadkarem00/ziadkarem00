@@ -78,7 +78,7 @@ Offline Rust-powered Windows workspace: import CSV, Markdown or text tickets, va
 
 <sub>Rust · Rule-based routing · Human review · MIT</sub>
 
-**[CacheScope](https://github.com/ziadkarem00/CacheScope)** — Local Windows project-size analyzer in Rust. Read-only size scanning and optional removal of one narrowly verified Cargo incremental dependency graph; not a general disk cleaner. [Portable v0.1.0](https://github.com/ziadkarem00/CacheScope/releases/tag/v0.1.0) · [Windows verification](https://github.com/ziadkarem00/CacheScope/actions/runs/52776317836) · MIT
+**[CacheScope](https://github.com/ziadkarem00/CacheScope)** — Local Windows project-size analyzer in Rust. Ranked read-only storage dashboard, eligibility explanations and exact-path preview before optional removal of one narrowly verified Cargo incremental dependency graph; not a general disk cleaner. [Portable v0.2.0](https://github.com/ziadkarem00/CacheScope/releases/tag/v0.2.0) · [Windows screenshot](https://github.com/ziadkarem00/CacheScope/blob/v0.2.0/screenshots/scan.png) · [Windows verification](https://github.com/ziadkarem00/CacheScope/actions/runs/52779829968) · MIT
 
 ## Selected Projects
 
