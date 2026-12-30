@@ -64,7 +64,19 @@ Local-first **Rust + Tauri 2** desktop apps for Windows x64 — built to run off
 
 ---
 
-**[Slipweft](https://github.com/ziadkarem00/Slipweft)** · A Rust CLI that turns support tickets into a review queue. It validates records, masks contact details and runs an optional classifier offline. [See the 8-ticket evaluation and the case it missed](https://github.com/ziadkarem00/Slipweft#does-it-work).
+### [Slipweft](https://github.com/ziadkarem00/Slipweft) — Local Support Triage
+
+<p align="center">
+  <a href="https://github.com/ziadkarem00/Slipweft">
+    <img src="https://raw.githubusercontent.com/ziadkarem00/Slipweft/v1.0.0/docs/review.png" alt="Slipweft v1.0.0 review screen showing eight synthetic tickets, masked emails, priorities, and queues with uncertain suggestions flagged" width="620" />
+  </a>
+</p>
+
+Offline Rust-powered Windows workspace: import CSV, Markdown or text tickets, validate records, mask email addresses, review suggested queues and export CSV, JSON or Markdown. The portable app opens its local interface in your browser; no account, API key or terminal required.
+
+[**Download v1.0.0 (Windows x64 ZIP) →**](https://github.com/ziadkarem00/Slipweft/releases/download/v1.0.0/Slipweft-v1.0.0-windows-x64.zip) · [Demo](https://github.com/ziadkarem00/Slipweft/blob/v1.0.0/docs/demo.gif) · [SHA256SUMS](https://github.com/ziadkarem00/Slipweft/releases/download/v1.0.0/SHA256SUMS.txt) · [Original CLI case study (8 synthetic tickets)](https://github.com/ziadkarem00/Slipweft#does-it-work)
+
+<sub>Rust · Local naïve Bayes suggestions · Human review · MIT</sub>
 
 ## Selected Projects
 
