@@ -68,15 +68,15 @@ Local-first **Rust + Tauri 2** desktop apps for Windows x64 — built to run off
 
 <p align="center">
   <a href="https://github.com/ziadkarem00/Slipweft">
-    <img src="https://raw.githubusercontent.com/ziadkarem00/Slipweft/v1.0.0/docs/review.png" alt="Slipweft v1.0.0 review screen showing eight synthetic tickets, masked emails, priorities, and queues with uncertain suggestions flagged" width="620" />
+    <img src="https://raw.githubusercontent.com/ziadkarem00/Slipweft/v1.1.0/docs/review.png" alt="Slipweft v1.1.0 review screen showing eight synthetic tickets, masked emails, hidden subjects, priorities and unknown or mixed-intent tickets deferred for review" width="620" />
   </a>
 </p>
 
-Offline Rust-powered Windows workspace: import CSV, Markdown or text tickets, validate records, mask email addresses, review suggested queues and export CSV, JSON or Markdown. The portable app opens its local interface in your browser; no account, API key or terminal required.
+Offline Rust-powered Windows workspace: import CSV, Markdown or text tickets, validate records, mask email addresses and review suggested queues before exporting CSV, JSON or Markdown. Local phrase routing supports English, Egyptian Arabic, Arabizi and mixed-language subjects, with custom queues and optional private subject preview. The portable app opens its local interface in your browser; no account, API key or terminal required.
 
-[**Download v1.0.0 (Windows x64 ZIP) →**](https://github.com/ziadkarem00/Slipweft/releases/download/v1.0.0/Slipweft-v1.0.0-windows-x64.zip) · [Demo](https://github.com/ziadkarem00/Slipweft/blob/v1.0.0/docs/demo.gif) · [SHA256SUMS](https://github.com/ziadkarem00/Slipweft/releases/download/v1.0.0/SHA256SUMS.txt) · [Original CLI case study (8 synthetic tickets)](https://github.com/ziadkarem00/Slipweft#does-it-work)
+[**Download v1.1.0 (Windows x64 ZIP) →**](https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/Slipweft-v1.1.0-windows-x64.zip) · [Demo](https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/demo.gif) · [SHA256SUMS](https://github.com/ziadkarem00/Slipweft/releases/download/v1.1.0/SHA256SUMS.txt) · [Desktop evaluation](https://github.com/ziadkarem00/Slipweft/blob/v1.1.0/docs/routing.md)
 
-<sub>Rust · Local naïve Bayes suggestions · Human review · MIT</sub>
+<sub>Rust · Rule-based routing · Human review · MIT</sub>
 
 **[CacheScope](https://github.com/ziadkarem00/CacheScope)** — Local Windows project-size analyzer in Rust. Read-only size scanning and optional removal of one narrowly verified Cargo incremental dependency graph; not a general disk cleaner. [Portable v0.1.0](https://github.com/ziadkarem00/CacheScope/releases/tag/v0.1.0) · [Windows verification](https://github.com/ziadkarem00/CacheScope/actions/runs/52776317836) · MIT
 
