@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/night-shift/hero-banner.jpg" alt="Night Shift — hand-inked illustration of a raccoon inventor sketching diagrams at a late-night Cairo workbench at 03:14 with a copper desk lamp, green CRT monitor, vintage comics, sleeping cat, coffee, and breadboard" width="100%" />
+  <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed"><img src="https://raw.githubusercontent.com/ziadkarem00/ziadkarem00/night-shift-render/night-shift.svg" alt="Night Shift — raccoon inventor at a Cairo workbench, with the local clock, changing weather outside the window, and recent public commits on the green CRT monitor" width="100%" /></a><br />
+  <sub>Hourly Cairo snapshot · <a href="https://aviationweather.gov/data/api/">NOAA AWC</a> Cairo airport (HECA) observation · <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed">recent public commits</a> · GitHub scheduling and image caching may delay updates. <a href="assets/night-shift/hero-banner.jpg">Original illustration</a></sub>
 </p>
 
 <table>
