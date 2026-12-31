@@ -23,7 +23,7 @@ jobs:
       - name: Publish only to artwork branch
         run: |
           git fetch origin night-shift-render
-          git worktree add --detach "$RUNNER_TEMP/render-branch" origin/night-shift-render
+          git worktree add --detach "$RUNNER_TEMP/render-branch" FETCH_HEAD
           cd "$RUNNER_TEMP/render-branch"
           cp "$RUNNER_TEMP/night-shift.svg" night-shift.svg
           git config user.name 'github-actions[bot]'
