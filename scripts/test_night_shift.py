@@ -13,7 +13,11 @@ class TestNightShift(unittest.TestCase):
             self.assertIsNone(n.weather(dt.datetime.now(n.UTC))["observed"])
     def test_render(self):
         svg=n.render(dt.datetime(2026,12,31,10,tzinfo=n.UTC),{"label":"No <data>","mode":"Unknown","observed":None},[("a&b","abc1234")])
-        ET.fromstring(svg)
+        root=ET.fromstring(svg)
+        visible=[el.text or "" for el in root.iter("{http://www.w3.org/2000/svg}text")]
+        self.assertFalse(any("10:00" in x or "12:00" in x for x in visible))
+        self.assertIn("tube-off",svg)
+        self.assertIn("commit-focus",svg)
         self.assertIn("a&amp;b",svg)
         self.assertIn("prefers-reduced-motion",svg)
         self.assertIn("data:image/jpeg;base64",svg)
