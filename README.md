@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed"><img src="https://raw.githubusercontent.com/ziadkarem00/ziadkarem00/night-shift-render/night-shift.svg" alt="Night Shift — raccoon inventor at a Cairo workbench, with the local clock, changing weather outside the window, and recent public commits on the green CRT monitor" width="100%" /></a><br />
+  <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed"><img src="https://raw.githubusercontent.com/ziadkarem00/ziadkarem00/night-shift-render/night-shift.svg" alt="Night Shift — raccoon inventor at a Cairo workbench, with changing weather outside the window, and recent public commits on the green CRT monitor" width="100%" /></a><br />
   <sub>Hourly Cairo snapshot · <a href="https://aviationweather.gov/data/api/">NOAA AWC</a> Cairo airport (HECA) observation · <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed">recent public commits</a> · GitHub scheduling and image caching may delay updates. <a href="assets/night-shift/hero-banner.jpg">Original illustration</a></sub>
 </p>
 
@@ -40,7 +40,10 @@ Four local-first **Rust applications for Windows x64** — Tauri desktop interfa
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/Context-Forge">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Context-Forge/main/docs/screenshots/context-forge-workspace.png" alt="Context Forge desktop workspace showing the file tree, redacted export preview and token budget meter" width="100%" />
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ziadkarem00/Context-Forge/main/docs/screenshots/context-forge-workspace.png" />
+          <img src="assets/featured/context.svg" alt="Context Forge desktop workspace showing the file tree, redacted export preview and token budget meter" width="100%" />
+        </picture>
       </a>
       <h3><a href="https://github.com/ziadkarem00/Context-Forge">Context Forge</a></h3>
       <p>Budgeted, secret-redacted AI context bundles from local codebases. Nested <code>.gitignore</code> rules, read-only Git diffs, offline token estimates and an optional CLI.</p>
@@ -49,7 +52,10 @@ Four local-first **Rust applications for Windows x64** — Tauri desktop interfa
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/md-forge">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/md-forge/main/docs/screenshots/md-forge-converter.png" alt="MD Forge desktop document-to-Markdown converter interface" width="100%" />
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ziadkarem00/md-forge/main/docs/screenshots/md-forge-converter.png" />
+          <img src="assets/featured/md.svg" alt="MD Forge desktop document-to-Markdown converter interface" width="100%" />
+        </picture>
       </a>
       <h3><a href="https://github.com/ziadkarem00/md-forge">MD Forge</a></h3>
       <p>Converts PDFs, Office files, spreadsheets, images (bundled English and Arabic OCR) and ZIP archives into Markdown. Local conversion and path-traversal protection.</p>
@@ -60,7 +66,10 @@ Four local-first **Rust applications for Windows x64** — Tauri desktop interfa
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/Slipweft">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/Slipweft/v1.1.0/docs/review.png" alt="Slipweft v1.1.0 review screen showing eight synthetic tickets, hidden subjects, masked emails and tickets deferred for review" width="100%" />
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ziadkarem00/Slipweft/v1.1.0/docs/review.png" />
+          <img src="assets/featured/slipweft.svg" alt="Slipweft v1.1.0 review screen showing eight synthetic tickets, hidden subjects, masked emails and tickets deferred for review" width="100%" />
+        </picture>
       </a>
       <h3><a href="https://github.com/ziadkarem00/Slipweft">Slipweft</a></h3>
       <p>Offline ticket validation and human-reviewed routing. English, Egyptian Arabic, Arabizi and mixed-language phrase rules, custom queues, optional private subject preview; CSV, JSON or Markdown export.</p>
@@ -69,7 +78,10 @@ Four local-first **Rust applications for Windows x64** — Tauri desktop interfa
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ziadkarem00/CacheScope">
-        <img src="https://raw.githubusercontent.com/ziadkarem00/CacheScope/v0.2.0/screenshots/scan.png" alt="CacheScope v0.2.0 Windows CI dashboard on a disposable project with ranked logical sizes, one eligible debug graph and scan-only release profile" width="100%" />
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ziadkarem00/CacheScope/v0.2.0/screenshots/scan.png" />
+          <img src="assets/featured/cache.svg" alt="CacheScope v0.2.0 Windows CI dashboard on a disposable project with ranked logical sizes, one eligible debug graph and scan-only release profile" width="100%" />
+        </picture>
       </a>
       <h3><a href="https://github.com/ziadkarem00/CacheScope">CacheScope</a></h3>
       <p>Read-only project storage dashboard with ranked logical sizes, eligibility explanations and exact-path preview. Optional permanent removal of one narrowly verified Cargo incremental dependency graph; not a general disk cleaner.</p>
