@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed"><img src="https://raw.githubusercontent.com/ziadkarem00/ziadkarem00/night-shift-render/night-shift.svg" alt="Night Shift — raccoon inventor at a Cairo workbench, with changing weather outside the window, and recent public commits on the green CRT monitor" width="100%" /></a><br />
+  <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed"><img src="https://raw.githubusercontent.com/ziadkarem00/ziadkarem00/night-shift-render/night-shift.svg?art=2" alt="Night Shift — raccoon inventor at a Cairo workbench, with changing weather outside the window, and recent public commits on the green CRT monitor" width="100%" /></a><br />
   <sub>Hourly Cairo snapshot · <a href="https://aviationweather.gov/data/api/">NOAA AWC</a> Cairo airport (HECA) observation · <a href="https://github.com/ziadkarem00?tab=repositories&amp;sort=pushed">recent public commits</a> · GitHub scheduling and image caching may delay updates. <a href="assets/night-shift/hero-banner.jpg">Original illustration</a></sub>
 </p>
 
