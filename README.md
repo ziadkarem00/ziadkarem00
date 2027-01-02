@@ -116,7 +116,7 @@ Four local-first **Rust applications for Windows x64** — Tauri desktop interfa
 <summary><strong>More browser tools, experiments, web prototypes &amp; gifts</strong></summary>
 
 - **[VoxMark AI](https://github.com/ziadkarem00/voxmark)** — Right-click text-to-speech · browser mode and optional OpenAI TTS · MV3 · MIT ([release](https://github.com/ziadkarem00/voxmark/releases/tag/v1.0))
-- **[E-Typer](https://github.com/ziadkarem00/e-typer)** — Zero-dependency email shortcut expander · MV3 · MIT ([source](https://github.com/ziadkarem00/e-typer), [v1.0.0 release](https://github.com/ziadkarem00/e-typer/releases/tag/v1.0.0); latest source contains expansion fix)
+- **[E-Typer](https://github.com/ziadkarem00/e-typer)** — Zero-dependency email shortcut expander · MV3 · MIT ([source](https://github.com/ziadkarem00/e-typer), [v1.0.1 release](https://github.com/ziadkarem00/e-typer/releases/tag/v1.0.1))
 - **[BLOKZ — Tab & App Locker](https://github.com/ziadkarem00/BLOKZ-Tab-Locker)** — PIN-gated privacy overlay, not authentication · MV3 · MIT ([release](https://github.com/ziadkarem00/BLOKZ-Tab-Locker/releases/tag/v1.4.0))
 - **[AI Water Meter](https://github.com/ziadkarem00/ai-water-meter)** — ChatGPT and Gemini water estimator (rough estimates) · idea by Hussain Mostafa · MV3 · MIT ([release](https://github.com/ziadkarem00/ai-water-meter/releases/tag/v3.1.0))
 - **[Roast My CV](https://github.com/ziadkarem00/roast-my-cv)** — Bilingual résumé feedback prototype with Arabic RTL · React · Vite · MIT ([live demo](https://roast-my-cv-eight.vercel.app))
